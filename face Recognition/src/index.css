@@ -1,0 +1,31 @@
+body{
+  background-color: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+h1{
+  color:#c123b8;
+  text-align: center;
+  margin-top: 20px;
+}
+.card{
+  background-color: rgb(13, 177, 90);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  margin: 20px auto;
+  width: auto;
+
+}
+.image{
+  width: 100%;
+  height: auto;
+  border-radius: 20px 20px 20px 20px;
+  overflow: hidden;
+  box-shadow: 5px 4px 8px rgba(0,0,0,0.1);
+}
+.cards{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap : 20px;
+  padding: 20px;
+}
